@@ -51,6 +51,21 @@ git push
 
 Vào **Cài đặt → Export JSON**, bỏ file `dsa-progress-YYYY-MM-DD.json` vào `backups/` rồi commit. Khi đổi máy hoặc xoá dữ liệu trình duyệt: **Import JSON**. App nhắc backup nếu quá 14 ngày chưa export.
 
+## Deploy Vercel
+
+Sau khi đăng nhập Vercel CLI, chạy tại thư mục gốc:
+
+```bash
+vercel link --yes --project dsa-tracker --scope phuongtdds-projects
+vercel --prod
+```
+
+`vercel.json` cấu hình Vite và fallback cho các route khi mở trực tiếp hoặc refresh. Thư mục `backups/` được loại khỏi upload bằng `.vercelignore`.
+
+Tiến độ vẫn lưu trong `localStorage` với key `dsa-progress`. Deploy lại trên **cùng domain, cùng trình duyệt/profile** sẽ giữ tiến độ; luôn dùng domain production cố định thay vì URL riêng của từng deployment.
+
+Khi chuyển từ localhost sang Vercel, vào **Cài đặt → Export JSON** trên localhost, rồi **Cài đặt → Import JSON** trên domain production. Dữ liệu không tự chuyển giữa các domain hoặc thiết bị. Xoá dữ liệu trình duyệt sẽ xoá tiến độ, vì vậy vẫn cần backup JSON.
+
 ## Cấu trúc
 
 ```
