@@ -1,0 +1,140 @@
+{
+  "version": 1,
+  "problems": {
+    "contains-duplicate": {
+      "status": "done",
+      "attempts": [
+        {
+          "date": "2026-09-28",
+          "rating": "easy",
+          "usedSolution": false,
+          "isReview": false,
+          "minutes": 10
+        }
+      ],
+      "notes": "**2026-09-28:** Ban đầu dùng HashMap với isContainsKey(), tuy nhiên khi đổi sang HashSet thì nhanh hơn",
+      "reviewStage": 1,
+      "nextReview": "2026-10-05"
+    },
+    "valid-anagram": {
+      "status": "done",
+      "attempts": [
+        {
+          "date": "2026-09-29",
+          "rating": "medium",
+          "usedSolution": false,
+          "isReview": false,
+          "minutes": 30
+        }
+      ],
+      "notes": "**2026-09-29:** có thể dùng ký tự ASCII",
+      "reviewStage": 0,
+      "nextReview": "2026-10-02"
+    },
+    "two-sum": {
+      "status": "done",
+      "attempts": [
+        {
+          "date": "2026-10-01",
+          "rating": "easy",
+          "usedSolution": false,
+          "isReview": false,
+          "minutes": 10
+        }
+      ],
+      "notes": "",
+      "reviewStage": 1,
+      "nextReview": "2026-10-08"
+    },
+    "group-anagrams": {
+      "status": "done",
+      "attempts": [
+        {
+          "date": "2026-10-20",
+          "rating": "medium",
+          "usedSolution": true,
+          "isReview": false,
+          "minutes": 30
+        }
+      ],
+      "notes": "",
+      "reviewStage": 0,
+      "nextReview": "2026-10-23"
+    },
+    "top-k-frequent-elements": {
+      "status": "done",
+      "attempts": [
+        {
+          "date": "2026-11-13",
+          "rating": "medium",
+          "usedSolution": true,
+          "isReview": false
+        }
+      ],
+      "notes": "",
+      "reviewStage": 0,
+      "nextReview": "2026-11-16"
+    },
+    "encode-and-decode-strings": {
+      "status": "done",
+      "attempts": [
+        {
+          "date": "2026-12-28",
+          "rating": "medium",
+          "usedSolution": true,
+          "isReview": false,
+          "minutes": 30
+        }
+      ],
+      "notes": "**2026-12-28:** Hash một String với prefix là [length]#\nlength là độ dài chuỗi, # là ký tự để cắt chuỗi con và lưu vào list",
+      "reviewStage": 0,
+      "nextReview": "2026-12-31"
+    },
+    "product-of-array-except-self": {
+      "status": "done",
+      "attempts": [
+        {
+          "date": "2026-12-29",
+          "rating": "medium",
+          "usedSolution": false,
+          "isReview": false,
+          "minutes": 60
+        }
+      ],
+      "notes": "**2026-12-29:** Tạo 2 mảng L_R và R_L để lưu tổng nhân các phần tử của index đó bên trái và bên phải\nCó thể thử implement với 1 mảng thay vì 2.",
+      "reviewStage": 0,
+      "nextReview": "2027-01-01"
+    },
+    "valid-sudoku": {
+      "status": "done",
+      "attempts": [
+        {
+          "date": "2026-12-30",
+          "rating": "medium",
+          "usedSolution": false,
+          "isReview": false,
+          "minutes": 60
+        }
+      ],
+      "notes": "**2026-12-30:** Tính index của các ô 3x3 bằng (row/3)*3 + col/3\nDùng Set để kiểm tra đã add các element trước đó theo ô, hàng và cột chưa để kiểm tra trùng lặp",
+      "reviewStage": 0,
+      "nextReview": "2027-01-02"
+    },
+    "longest-consecutive-sequence": {
+      "status": "done",
+      "attempts": [
+        {
+          "date": "2026-12-31",
+          "rating": "medium",
+          "usedSolution": false,
+          "isReview": false,
+          "minutes": 70
+        }
+      ],
+      "notes": "**2026-12-31:** HashSet để loại bỏ phần tử trùng lặp, tìm start của chuỗi để bắt đầu đếm (!contains(i-1))",
+      "reviewStage": 0,
+      "nextReview": "2027-01-03"
+    }
+  },
+  "lastExportAt": "2026-12-31T03:21:16.395Z"
+}
